@@ -2,7 +2,7 @@
  "data": [
   {
    "name": "charset-normalizer",
-   "downloads": 1450738525,
+   "downloads": 1527784869,
    "css_class": "abi3-only",
    "icon": "\u2717",
    "has_abi3_wheel": true,
@@ -12,7 +12,7 @@
   },
   {
    "name": "cryptography",
-   "downloads": 1317045984,
+   "downloads": 1361212430,
    "css_class": "abi3t",
    "icon": "\ud83e\uddf5",
    "has_abi3_wheel": true,
@@ -22,17 +22,7 @@
   },
   {
    "name": "protobuf",
-   "downloads": 726176210,
-   "css_class": "abi3-only",
-   "icon": "\u2717",
-   "has_abi3_wheel": true,
-   "has_abi3t_wheel": false,
-   "stable_free_threaded_wheel": false,
-   "title": "abi3 wheels, but no abi3t wheels"
-  },
-  {
-   "name": "watchfiles",
-   "downloads": 353451654,
+   "downloads": 787934693,
    "css_class": "abi3-only",
    "icon": "\u2717",
    "has_abi3_wheel": true,
@@ -42,7 +32,17 @@
   },
   {
    "name": "psutil",
-   "downloads": 352457256,
+   "downloads": 404620242,
+   "css_class": "abi3-only",
+   "icon": "\u2717",
+   "has_abi3_wheel": true,
+   "has_abi3t_wheel": false,
+   "stable_free_threaded_wheel": false,
+   "title": "abi3 wheels, but no abi3t wheels"
+  },
+  {
+   "name": "watchfiles",
+   "downloads": 387353775,
    "css_class": "abi3-only",
    "icon": "\u2717",
    "has_abi3_wheel": true,
@@ -52,7 +52,7 @@
   },
   {
    "name": "wcwidth",
-   "downloads": 283532049,
+   "downloads": 298042273,
    "css_class": "abi3-only",
    "icon": "\u2717",
    "has_abi3_wheel": true,
@@ -62,7 +62,7 @@
   },
   {
    "name": "hf-xet",
-   "downloads": 234446922,
+   "downloads": 252498019,
    "css_class": "abi3-only",
    "icon": "\u2717",
    "has_abi3_wheel": true,
@@ -72,27 +72,7 @@
   },
   {
    "name": "tokenizers",
-   "downloads": 205008768,
-   "css_class": "abi3-only",
-   "icon": "\u2717",
-   "has_abi3_wheel": true,
-   "has_abi3t_wheel": false,
-   "stable_free_threaded_wheel": false,
-   "title": "abi3 wheels, but no abi3t wheels"
-  },
-  {
-   "name": "pynacl",
-   "downloads": 180233524,
-   "css_class": "abi3-only",
-   "icon": "\u2717",
-   "has_abi3_wheel": true,
-   "has_abi3t_wheel": false,
-   "stable_free_threaded_wheel": false,
-   "title": "abi3 wheels, but no abi3t wheels"
-  },
-  {
-   "name": "bcrypt",
-   "downloads": 172781905,
+   "downloads": 226031914,
    "css_class": "abi3-only",
    "icon": "\u2717",
    "has_abi3_wheel": true,
@@ -102,7 +82,27 @@
   },
   {
    "name": "pymupdf",
-   "downloads": 118343922,
+   "downloads": 188113291,
+   "css_class": "abi3-only",
+   "icon": "\u2717",
+   "has_abi3_wheel": true,
+   "has_abi3t_wheel": false,
+   "stable_free_threaded_wheel": false,
+   "title": "abi3 wheels, but no abi3t wheels"
+  },
+  {
+   "name": "bcrypt",
+   "downloads": 170939471,
+   "css_class": "abi3t",
+   "icon": "\ud83e\uddf5",
+   "has_abi3_wheel": true,
+   "has_abi3t_wheel": true,
+   "stable_free_threaded_wheel": true,
+   "title": "abi3 and abi3t wheels"
+  },
+  {
+   "name": "pynacl",
+   "downloads": 167453764,
    "css_class": "abi3-only",
    "icon": "\u2717",
    "has_abi3_wheel": true,
@@ -112,7 +112,7 @@
   },
   {
    "name": "tornado",
-   "downloads": 117669398,
+   "downloads": 124047778,
    "css_class": "abi3-only",
    "icon": "\u2717",
    "has_abi3_wheel": true,
@@ -122,7 +122,7 @@
   },
   {
    "name": "pyzmq",
-   "downloads": 109881085,
+   "downloads": 120713701,
    "css_class": "abi3-only",
    "icon": "\u2717",
    "has_abi3_wheel": true,
@@ -132,7 +132,7 @@
   },
   {
    "name": "ast-serialize",
-   "downloads": 103834459,
+   "downloads": 113330161,
    "css_class": "abi3t",
    "icon": "\ud83e\uddf5",
    "has_abi3_wheel": true,
@@ -142,7 +142,7 @@
   },
   {
    "name": "litellm",
-   "downloads": 100336915,
+   "downloads": 106681449,
    "css_class": "abi3-only",
    "icon": "\u2717",
    "has_abi3_wheel": true,
@@ -152,7 +152,17 @@
   },
   {
    "name": "cython",
-   "downloads": 89944668,
+   "downloads": 96777392,
+   "css_class": "abi3-only",
+   "icon": "\u2717",
+   "has_abi3_wheel": true,
+   "has_abi3t_wheel": false,
+   "stable_free_threaded_wheel": false,
+   "title": "abi3 wheels, but no abi3t wheels"
+  },
+  {
+   "name": "duckdb",
+   "downloads": 93527878,
    "css_class": "abi3-only",
    "icon": "\u2717",
    "has_abi3_wheel": true,
@@ -162,7 +172,7 @@
   },
   {
    "name": "safetensors",
-   "downloads": 89829015,
+   "downloads": 93393478,
    "css_class": "abi3-only",
    "icon": "\u2717",
    "has_abi3_wheel": true,
@@ -172,7 +182,7 @@
   },
   {
    "name": "uuid-utils",
-   "downloads": 84859985,
+   "downloads": 92228580,
    "css_class": "abi3-only",
    "icon": "\u2717",
    "has_abi3_wheel": true,
@@ -182,7 +192,7 @@
   },
   {
    "name": "pycryptodome",
-   "downloads": 82381928,
+   "downloads": 85710441,
    "css_class": "abi3-only",
    "icon": "\u2717",
    "has_abi3_wheel": true,
@@ -192,27 +202,17 @@
   },
   {
    "name": "argon2-cffi-bindings",
-   "downloads": 78009438,
+   "downloads": 85655094,
    "css_class": "abi3t",
    "icon": "\ud83e\uddf5",
    "has_abi3_wheel": true,
    "has_abi3t_wheel": true,
    "stable_free_threaded_wheel": true,
    "title": "abi3 and abi3t wheels"
-  },
-  {
-   "name": "duckdb",
-   "downloads": 71401791,
-   "css_class": "abi3-only",
-   "icon": "\u2717",
-   "has_abi3_wheel": true,
-   "has_abi3t_wheel": false,
-   "stable_free_threaded_wheel": false,
-   "title": "abi3 wheels, but no abi3t wheels"
   },
   {
    "name": "hypothesis",
-   "downloads": 65857275,
+   "downloads": 75732434,
    "css_class": "abi3t",
    "icon": "\ud83e\uddf5",
    "has_abi3_wheel": true,
@@ -221,28 +221,8 @@
    "title": "abi3 and abi3t wheels"
   },
   {
-   "name": "polars-runtime-32",
-   "downloads": 56305483,
-   "css_class": "abi3-only",
-   "icon": "\u2717",
-   "has_abi3_wheel": true,
-   "has_abi3t_wheel": false,
-   "stable_free_threaded_wheel": false,
-   "title": "abi3 wheels, but no abi3t wheels"
-  },
-  {
-   "name": "pycryptodomex",
-   "downloads": 52942273,
-   "css_class": "abi3-only",
-   "icon": "\u2717",
-   "has_abi3_wheel": true,
-   "has_abi3t_wheel": false,
-   "stable_free_threaded_wheel": false,
-   "title": "abi3 wheels, but no abi3t wheels"
-  },
-  {
    "name": "opencv-python-headless",
-   "downloads": 51506041,
+   "downloads": 73164824,
    "css_class": "abi3-only",
    "icon": "\u2717",
    "has_abi3_wheel": true,
@@ -251,8 +231,8 @@
    "title": "abi3 wheels, but no abi3t wheels"
   },
   {
-   "name": "triton",
-   "downloads": 48742285,
+   "name": "polars-runtime-32",
+   "downloads": 67532626,
    "css_class": "abi3-only",
    "icon": "\u2717",
    "has_abi3_wheel": true,
@@ -262,7 +242,17 @@
   },
   {
    "name": "av",
-   "downloads": 47439258,
+   "downloads": 57118761,
+   "css_class": "abi3-only",
+   "icon": "\u2717",
+   "has_abi3_wheel": true,
+   "has_abi3t_wheel": false,
+   "stable_free_threaded_wheel": false,
+   "title": "abi3 wheels, but no abi3t wheels"
+  },
+  {
+   "name": "pycryptodomex",
+   "downloads": 55728932,
    "css_class": "abi3-only",
    "icon": "\u2717",
    "has_abi3_wheel": true,
@@ -272,7 +262,17 @@
   },
   {
    "name": "temporalio",
-   "downloads": 43626540,
+   "downloads": 46753488,
+   "css_class": "abi3-only",
+   "icon": "\u2717",
+   "has_abi3_wheel": true,
+   "has_abi3t_wheel": false,
+   "stable_free_threaded_wheel": false,
+   "title": "abi3 wheels, but no abi3t wheels"
+  },
+  {
+   "name": "triton",
+   "downloads": 46320865,
    "css_class": "abi3-only",
    "icon": "\u2717",
    "has_abi3_wheel": true,
@@ -282,7 +282,7 @@
   },
   {
    "name": "nh3",
-   "downloads": 41242586,
+   "downloads": 44796111,
    "css_class": "abi3-only",
    "icon": "\u2717",
    "has_abi3_wheel": true,
@@ -292,17 +292,7 @@
   },
   {
    "name": "zopfli",
-   "downloads": 39859124,
-   "css_class": "abi3-only",
-   "icon": "\u2717",
-   "has_abi3_wheel": true,
-   "has_abi3t_wheel": false,
-   "stable_free_threaded_wheel": false,
-   "title": "abi3 wheels, but no abi3t wheels"
-  },
-  {
-   "name": "opencv-python",
-   "downloads": 35075392,
+   "downloads": 44461909,
    "css_class": "abi3-only",
    "icon": "\u2717",
    "has_abi3_wheel": true,
@@ -312,7 +302,7 @@
   },
   {
    "name": "curl-cffi",
-   "downloads": 34176349,
+   "downloads": 34330574,
    "css_class": "abi3t",
    "icon": "\ud83e\uddf5",
    "has_abi3_wheel": true,
@@ -321,8 +311,18 @@
    "title": "abi3 and abi3t wheels"
   },
   {
+   "name": "opencv-python",
+   "downloads": 33887264,
+   "css_class": "abi3-only",
+   "icon": "\u2717",
+   "has_abi3_wheel": true,
+   "has_abi3t_wheel": false,
+   "stable_free_threaded_wheel": false,
+   "title": "abi3 wheels, but no abi3t wheels"
+  },
+  {
    "name": "lupa",
-   "downloads": 26407612,
+   "downloads": 30308331,
    "css_class": "abi3-only",
    "icon": "\u2717",
    "has_abi3_wheel": true,
@@ -332,7 +332,7 @@
   },
   {
    "name": "awscrt",
-   "downloads": 25220111,
+   "downloads": 28398591,
    "css_class": "abi3t",
    "icon": "\ud83e\uddf5",
    "has_abi3_wheel": true,
@@ -342,7 +342,7 @@
   },
   {
    "name": "dbt-extractor",
-   "downloads": 21694276,
+   "downloads": 22587236,
    "css_class": "abi3-only",
    "icon": "\u2717",
    "has_abi3_wheel": true,
@@ -352,27 +352,7 @@
   },
   {
    "name": "onnx",
-   "downloads": 16571343,
-   "css_class": "abi3-only",
-   "icon": "\u2717",
-   "has_abi3_wheel": true,
-   "has_abi3t_wheel": false,
-   "stable_free_threaded_wheel": false,
-   "title": "abi3 wheels, but no abi3t wheels"
-  },
-  {
-   "name": "deptry",
-   "downloads": 15235708,
-   "css_class": "abi3-only",
-   "icon": "\u2717",
-   "has_abi3_wheel": true,
-   "has_abi3t_wheel": false,
-   "stable_free_threaded_wheel": false,
-   "title": "abi3 wheels, but no abi3t wheels"
-  },
-  {
-   "name": "pyogrio",
-   "downloads": 14965259,
+   "downloads": 17611394,
    "css_class": "abi3-only",
    "icon": "\u2717",
    "has_abi3_wheel": true,
@@ -382,7 +362,7 @@
   },
   {
    "name": "tree-sitter-javascript",
-   "downloads": 14963690,
+   "downloads": 17353149,
    "css_class": "abi3-only",
    "icon": "\u2717",
    "has_abi3_wheel": true,
@@ -391,28 +371,8 @@
    "title": "abi3 wheels, but no abi3t wheels"
   },
   {
-   "name": "soxr",
-   "downloads": 13839253,
-   "css_class": "abi3-only",
-   "icon": "\u2717",
-   "has_abi3_wheel": true,
-   "has_abi3t_wheel": false,
-   "stable_free_threaded_wheel": false,
-   "title": "abi3 wheels, but no abi3t wheels"
-  },
-  {
-   "name": "faiss-cpu",
-   "downloads": 12988053,
-   "css_class": "abi3-only",
-   "icon": "\u2717",
-   "has_abi3_wheel": true,
-   "has_abi3t_wheel": false,
-   "stable_free_threaded_wheel": false,
-   "title": "abi3 wheels, but no abi3t wheels"
-  },
-  {
-   "name": "tree-sitter-python",
-   "downloads": 12911304,
+   "name": "deptry",
+   "downloads": 16789040,
    "css_class": "abi3-only",
    "icon": "\u2717",
    "has_abi3_wheel": true,
@@ -422,7 +382,7 @@
   },
   {
    "name": "tree-sitter-typescript",
-   "downloads": 12690741,
+   "downloads": 15580686,
    "css_class": "abi3-only",
    "icon": "\u2717",
    "has_abi3_wheel": true,
@@ -431,88 +391,8 @@
    "title": "abi3 wheels, but no abi3t wheels"
   },
   {
-   "name": "tree-sitter-bash",
-   "downloads": 12302559,
-   "css_class": "abi3-only",
-   "icon": "\u2717",
-   "has_abi3_wheel": true,
-   "has_abi3t_wheel": false,
-   "stable_free_threaded_wheel": false,
-   "title": "abi3 wheels, but no abi3t wheels"
-  },
-  {
-   "name": "obstore",
-   "downloads": 12176440,
-   "css_class": "abi3t",
-   "icon": "\ud83e\uddf5",
-   "has_abi3_wheel": true,
-   "has_abi3t_wheel": true,
-   "stable_free_threaded_wheel": true,
-   "title": "abi3 and abi3t wheels"
-  },
-  {
-   "name": "pikepdf",
-   "downloads": 12146356,
-   "css_class": "abi3-only",
-   "icon": "\u2717",
-   "has_abi3_wheel": true,
-   "has_abi3t_wheel": false,
-   "stable_free_threaded_wheel": false,
-   "title": "abi3 wheels, but no abi3t wheels"
-  },
-  {
-   "name": "nemo-relay",
-   "downloads": 11378459,
-   "css_class": "abi3-only",
-   "icon": "\u2717",
-   "has_abi3_wheel": true,
-   "has_abi3t_wheel": false,
-   "stable_free_threaded_wheel": false,
-   "title": "abi3 wheels, but no abi3t wheels"
-  },
-  {
-   "name": "resvg-py",
-   "downloads": 10998714,
-   "css_class": "abi3t",
-   "icon": "\ud83e\uddf5",
-   "has_abi3_wheel": true,
-   "has_abi3t_wheel": true,
-   "stable_free_threaded_wheel": true,
-   "title": "abi3 and abi3t wheels"
-  },
-  {
-   "name": "audioop-lts",
-   "downloads": 10909595,
-   "css_class": "abi3-only",
-   "icon": "\u2717",
-   "has_abi3_wheel": true,
-   "has_abi3t_wheel": false,
-   "stable_free_threaded_wheel": false,
-   "title": "abi3 wheels, but no abi3t wheels"
-  },
-  {
-   "name": "primp",
-   "downloads": 10711436,
-   "css_class": "abi3-only",
-   "icon": "\u2717",
-   "has_abi3_wheel": true,
-   "has_abi3t_wheel": false,
-   "stable_free_threaded_wheel": false,
-   "title": "abi3 wheels, but no abi3t wheels"
-  },
-  {
-   "name": "firecrawl-anydoc",
-   "downloads": 10700602,
-   "css_class": "abi3-only",
-   "icon": "\u2717",
-   "has_abi3_wheel": true,
-   "has_abi3t_wheel": false,
-   "stable_free_threaded_wheel": false,
-   "title": "abi3 wheels, but no abi3t wheels"
-  },
-  {
-   "name": "dependency-injector",
-   "downloads": 10522015,
+   "name": "tree-sitter-python",
+   "downloads": 15220920,
    "css_class": "abi3-only",
    "icon": "\u2717",
    "has_abi3_wheel": true,
@@ -522,7 +402,7 @@
   },
   {
    "name": "pyqwest",
-   "downloads": 10470723,
+   "downloads": 14839456,
    "css_class": "abi3t",
    "icon": "\ud83e\uddf5",
    "has_abi3_wheel": true,
@@ -531,8 +411,8 @@
    "title": "abi3 and abi3t wheels"
   },
   {
-   "name": "burner-redis",
-   "downloads": 9930383,
+   "name": "pikepdf",
+   "downloads": 14827941,
    "css_class": "abi3-only",
    "icon": "\u2717",
    "has_abi3_wheel": true,
@@ -541,8 +421,98 @@
    "title": "abi3 wheels, but no abi3t wheels"
   },
   {
-   "name": "shap",
-   "downloads": 9863748,
+   "name": "soxr",
+   "downloads": 14469192,
+   "css_class": "abi3-only",
+   "icon": "\u2717",
+   "has_abi3_wheel": true,
+   "has_abi3t_wheel": false,
+   "stable_free_threaded_wheel": false,
+   "title": "abi3 wheels, but no abi3t wheels"
+  },
+  {
+   "name": "pyogrio",
+   "downloads": 13658725,
+   "css_class": "abi3-only",
+   "icon": "\u2717",
+   "has_abi3_wheel": true,
+   "has_abi3t_wheel": false,
+   "stable_free_threaded_wheel": false,
+   "title": "abi3 wheels, but no abi3t wheels"
+  },
+  {
+   "name": "faiss-cpu",
+   "downloads": 12914082,
+   "css_class": "abi3-only",
+   "icon": "\u2717",
+   "has_abi3_wheel": true,
+   "has_abi3t_wheel": false,
+   "stable_free_threaded_wheel": false,
+   "title": "abi3 wheels, but no abi3t wheels"
+  },
+  {
+   "name": "obstore",
+   "downloads": 12831579,
+   "css_class": "abi3t",
+   "icon": "\ud83e\uddf5",
+   "has_abi3_wheel": true,
+   "has_abi3t_wheel": true,
+   "stable_free_threaded_wheel": true,
+   "title": "abi3 and abi3t wheels"
+  },
+  {
+   "name": "resvg-py",
+   "downloads": 12623019,
+   "css_class": "abi3t",
+   "icon": "\ud83e\uddf5",
+   "has_abi3_wheel": true,
+   "has_abi3t_wheel": true,
+   "stable_free_threaded_wheel": true,
+   "title": "abi3 and abi3t wheels"
+  },
+  {
+   "name": "audioop-lts",
+   "downloads": 12448248,
+   "css_class": "abi3-only",
+   "icon": "\u2717",
+   "has_abi3_wheel": true,
+   "has_abi3t_wheel": false,
+   "stable_free_threaded_wheel": false,
+   "title": "abi3 wheels, but no abi3t wheels"
+  },
+  {
+   "name": "tree-sitter-bash",
+   "downloads": 12397044,
+   "css_class": "abi3-only",
+   "icon": "\u2717",
+   "has_abi3_wheel": true,
+   "has_abi3t_wheel": false,
+   "stable_free_threaded_wheel": false,
+   "title": "abi3 wheels, but no abi3t wheels"
+  },
+  {
+   "name": "burner-redis",
+   "downloads": 11985105,
+   "css_class": "abi3-only",
+   "icon": "\u2717",
+   "has_abi3_wheel": true,
+   "has_abi3t_wheel": false,
+   "stable_free_threaded_wheel": false,
+   "title": "abi3 wheels, but no abi3t wheels"
+  },
+  {
+   "name": "dependency-injector",
+   "downloads": 11052678,
+   "css_class": "abi3-only",
+   "icon": "\u2717",
+   "has_abi3_wheel": true,
+   "has_abi3t_wheel": false,
+   "stable_free_threaded_wheel": false,
+   "title": "abi3 wheels, but no abi3t wheels"
+  },
+  {
+   "name": "primp",
+   "downloads": 10965582,
    "css_class": "abi3-only",
    "icon": "\u2717",
    "has_abi3_wheel": true,
@@ -552,7 +522,7 @@
   },
   {
    "name": "deltalake",
-   "downloads": 9679697,
+   "downloads": 10675073,
    "css_class": "abi3-only",
    "icon": "\u2717",
    "has_abi3_wheel": true,
@@ -561,8 +531,8 @@
    "title": "abi3 wheels, but no abi3t wheels"
   },
   {
-   "name": "tree-sitter-c",
-   "downloads": 9548572,
+   "name": "firecrawl-anydoc",
+   "downloads": 10562533,
    "css_class": "abi3-only",
    "icon": "\u2717",
    "has_abi3_wheel": true,
@@ -572,27 +542,7 @@
   },
   {
    "name": "opencv-contrib-python",
-   "downloads": 8823613,
-   "css_class": "abi3-only",
-   "icon": "\u2717",
-   "has_abi3_wheel": true,
-   "has_abi3t_wheel": false,
-   "stable_free_threaded_wheel": false,
-   "title": "abi3 wheels, but no abi3t wheels"
-  },
-  {
-   "name": "chromadb",
-   "downloads": 8502921,
-   "css_class": "abi3-only",
-   "icon": "\u2717",
-   "has_abi3_wheel": true,
-   "has_abi3t_wheel": false,
-   "stable_free_threaded_wheel": false,
-   "title": "abi3 wheels, but no abi3t wheels"
-  },
-  {
-   "name": "tree-sitter-java",
-   "downloads": 8329817,
+   "downloads": 9919482,
    "css_class": "abi3-only",
    "icon": "\u2717",
    "has_abi3_wheel": true,
@@ -602,7 +552,7 @@
   },
   {
    "name": "jsonschema-rs",
-   "downloads": 8046354,
+   "downloads": 9867097,
    "css_class": "abi3-only",
    "icon": "\u2717",
    "has_abi3_wheel": true,
@@ -611,78 +561,8 @@
    "title": "abi3 wheels, but no abi3t wheels"
   },
   {
-   "name": "tree-sitter-go",
-   "downloads": 8017577,
-   "css_class": "abi3-only",
-   "icon": "\u2717",
-   "has_abi3_wheel": true,
-   "has_abi3t_wheel": false,
-   "stable_free_threaded_wheel": false,
-   "title": "abi3 wheels, but no abi3t wheels"
-  },
-  {
-   "name": "openai-harmony",
-   "downloads": 7965513,
-   "css_class": "abi3-only",
-   "icon": "\u2717",
-   "has_abi3_wheel": true,
-   "has_abi3t_wheel": false,
-   "stable_free_threaded_wheel": false,
-   "title": "abi3 wheels, but no abi3t wheels"
-  },
-  {
-   "name": "lancedb",
-   "downloads": 7962384,
-   "css_class": "abi3-only",
-   "icon": "\u2717",
-   "has_abi3_wheel": true,
-   "has_abi3t_wheel": false,
-   "stable_free_threaded_wheel": false,
-   "title": "abi3 wheels, but no abi3t wheels"
-  },
-  {
-   "name": "tree-sitter-c-sharp",
-   "downloads": 7918491,
-   "css_class": "abi3-only",
-   "icon": "\u2717",
-   "has_abi3_wheel": true,
-   "has_abi3t_wheel": false,
-   "stable_free_threaded_wheel": false,
-   "title": "abi3 wheels, but no abi3t wheels"
-  },
-  {
-   "name": "tree-sitter-rust",
-   "downloads": 7908314,
-   "css_class": "abi3-only",
-   "icon": "\u2717",
-   "has_abi3_wheel": true,
-   "has_abi3t_wheel": false,
-   "stable_free_threaded_wheel": false,
-   "title": "abi3 wheels, but no abi3t wheels"
-  },
-  {
-   "name": "arro3-core",
-   "downloads": 7663323,
-   "css_class": "abi3-only",
-   "icon": "\u2717",
-   "has_abi3_wheel": true,
-   "has_abi3t_wheel": false,
-   "stable_free_threaded_wheel": false,
-   "title": "abi3 wheels, but no abi3t wheels"
-  },
-  {
-   "name": "rustworkx",
-   "downloads": 7071098,
-   "css_class": "abi3-only",
-   "icon": "\u2717",
-   "has_abi3_wheel": true,
-   "has_abi3t_wheel": false,
-   "stable_free_threaded_wheel": false,
-   "title": "abi3 wheels, but no abi3t wheels"
-  },
-  {
-   "name": "tree-sitter-yaml",
-   "downloads": 6857863,
+   "name": "tree-sitter-c",
+   "downloads": 9690287,
    "css_class": "abi3-only",
    "icon": "\u2717",
    "has_abi3_wheel": true,
@@ -692,7 +572,7 @@
   },
   {
    "name": "protobuf-py-ext",
-   "downloads": 6660959,
+   "downloads": 9683244,
    "css_class": "abi3t",
    "icon": "\ud83e\uddf5",
    "has_abi3_wheel": true,
@@ -701,18 +581,8 @@
    "title": "abi3 and abi3t wheels"
   },
   {
-   "name": "timezonefinder",
-   "downloads": 6429889,
-   "css_class": "abi3t",
-   "icon": "\ud83e\uddf5",
-   "has_abi3_wheel": true,
-   "has_abi3t_wheel": true,
-   "stable_free_threaded_wheel": true,
-   "title": "abi3 and abi3t wheels"
-  },
-  {
-   "name": "pyiceberg-core",
-   "downloads": 5972453,
+   "name": "shap",
+   "downloads": 9551084,
    "css_class": "abi3-only",
    "icon": "\u2717",
    "has_abi3_wheel": true,
@@ -721,8 +591,88 @@
    "title": "abi3 wheels, but no abi3t wheels"
   },
   {
-   "name": "tach",
-   "downloads": 5894608,
+   "name": "arro3-core",
+   "downloads": 8741872,
+   "css_class": "abi3-only",
+   "icon": "\u2717",
+   "has_abi3_wheel": true,
+   "has_abi3t_wheel": false,
+   "stable_free_threaded_wheel": false,
+   "title": "abi3 wheels, but no abi3t wheels"
+  },
+  {
+   "name": "tree-sitter-rust",
+   "downloads": 8547515,
+   "css_class": "abi3-only",
+   "icon": "\u2717",
+   "has_abi3_wheel": true,
+   "has_abi3t_wheel": false,
+   "stable_free_threaded_wheel": false,
+   "title": "abi3 wheels, but no abi3t wheels"
+  },
+  {
+   "name": "nemo-relay",
+   "downloads": 8442516,
+   "css_class": "abi3-only",
+   "icon": "\u2717",
+   "has_abi3_wheel": true,
+   "has_abi3t_wheel": false,
+   "stable_free_threaded_wheel": false,
+   "title": "abi3 wheels, but no abi3t wheels"
+  },
+  {
+   "name": "tree-sitter-java",
+   "downloads": 8260099,
+   "css_class": "abi3-only",
+   "icon": "\u2717",
+   "has_abi3_wheel": true,
+   "has_abi3t_wheel": false,
+   "stable_free_threaded_wheel": false,
+   "title": "abi3 wheels, but no abi3t wheels"
+  },
+  {
+   "name": "openai-harmony",
+   "downloads": 8136615,
+   "css_class": "abi3-only",
+   "icon": "\u2717",
+   "has_abi3_wheel": true,
+   "has_abi3t_wheel": false,
+   "stable_free_threaded_wheel": false,
+   "title": "abi3 wheels, but no abi3t wheels"
+  },
+  {
+   "name": "tree-sitter-go",
+   "downloads": 8052063,
+   "css_class": "abi3-only",
+   "icon": "\u2717",
+   "has_abi3_wheel": true,
+   "has_abi3t_wheel": false,
+   "stable_free_threaded_wheel": false,
+   "title": "abi3 wheels, but no abi3t wheels"
+  },
+  {
+   "name": "chromadb",
+   "downloads": 7928419,
+   "css_class": "abi3-only",
+   "icon": "\u2717",
+   "has_abi3_wheel": true,
+   "has_abi3t_wheel": false,
+   "stable_free_threaded_wheel": false,
+   "title": "abi3 wheels, but no abi3t wheels"
+  },
+  {
+   "name": "tree-sitter-c-sharp",
+   "downloads": 7876130,
+   "css_class": "abi3-only",
+   "icon": "\u2717",
+   "has_abi3_wheel": true,
+   "has_abi3t_wheel": false,
+   "stable_free_threaded_wheel": false,
+   "title": "abi3 wheels, but no abi3t wheels"
+  },
+  {
+   "name": "rustworkx",
+   "downloads": 7528180,
    "css_class": "abi3-only",
    "icon": "\u2717",
    "has_abi3_wheel": true,
@@ -732,167 +682,7 @@
   },
   {
    "name": "tree-sitter-cpp",
-   "downloads": 5669273,
-   "css_class": "abi3-only",
-   "icon": "\u2717",
-   "has_abi3_wheel": true,
-   "has_abi3t_wheel": false,
-   "stable_free_threaded_wheel": false,
-   "title": "abi3 wheels, but no abi3t wheels"
-  },
-  {
-   "name": "tree-sitter-language-pack",
-   "downloads": 5598253,
-   "css_class": "abi3-only",
-   "icon": "\u2717",
-   "has_abi3_wheel": true,
-   "has_abi3t_wheel": false,
-   "stable_free_threaded_wheel": false,
-   "title": "abi3 wheels, but no abi3t wheels"
-  },
-  {
-   "name": "pyside6-essentials",
-   "downloads": 5589446,
-   "css_class": "abi3-only",
-   "icon": "\u2717",
-   "has_abi3_wheel": true,
-   "has_abi3t_wheel": false,
-   "stable_free_threaded_wheel": false,
-   "title": "abi3 wheels, but no abi3t wheels"
-  },
-  {
-   "name": "pipdeptree",
-   "downloads": 5568922,
-   "css_class": "abi3-only",
-   "icon": "\u2717",
-   "has_abi3_wheel": true,
-   "has_abi3t_wheel": false,
-   "stable_free_threaded_wheel": false,
-   "title": "abi3 wheels, but no abi3t wheels"
-  },
-  {
-   "name": "clarabel",
-   "downloads": 5233044,
-   "css_class": "abi3-only",
-   "icon": "\u2717",
-   "has_abi3_wheel": true,
-   "has_abi3t_wheel": false,
-   "stable_free_threaded_wheel": false,
-   "title": "abi3 wheels, but no abi3t wheels"
-  },
-  {
-   "name": "shiboken6",
-   "downloads": 5179442,
-   "css_class": "abi3-only",
-   "icon": "\u2717",
-   "has_abi3_wheel": true,
-   "has_abi3t_wheel": false,
-   "stable_free_threaded_wheel": false,
-   "title": "abi3 wheels, but no abi3t wheels"
-  },
-  {
-   "name": "crcmod-plus",
-   "downloads": 5045169,
-   "css_class": "abi3-only",
-   "icon": "\u2717",
-   "has_abi3_wheel": true,
-   "has_abi3t_wheel": false,
-   "stable_free_threaded_wheel": false,
-   "title": "abi3 wheels, but no abi3t wheels"
-  },
-  {
-   "name": "llguidance",
-   "downloads": 5038145,
-   "css_class": "abi3-only",
-   "icon": "\u2717",
-   "has_abi3_wheel": true,
-   "has_abi3t_wheel": false,
-   "stable_free_threaded_wheel": false,
-   "title": "abi3 wheels, but no abi3t wheels"
-  },
-  {
-   "name": "tree-sitter-ruby",
-   "downloads": 4810350,
-   "css_class": "abi3-only",
-   "icon": "\u2717",
-   "has_abi3_wheel": true,
-   "has_abi3t_wheel": false,
-   "stable_free_threaded_wheel": false,
-   "title": "abi3 wheels, but no abi3t wheels"
-  },
-  {
-   "name": "tree-sitter-php",
-   "downloads": 4699103,
-   "css_class": "abi3-only",
-   "icon": "\u2717",
-   "has_abi3_wheel": true,
-   "has_abi3t_wheel": false,
-   "stable_free_threaded_wheel": false,
-   "title": "abi3 wheels, but no abi3t wheels"
-  },
-  {
-   "name": "cftime",
-   "downloads": 4656715,
-   "css_class": "abi3-only",
-   "icon": "\u2717",
-   "has_abi3_wheel": true,
-   "has_abi3t_wheel": false,
-   "stable_free_threaded_wheel": false,
-   "title": "abi3 wheels, but no abi3t wheels"
-  },
-  {
-   "name": "pylance",
-   "downloads": 4569213,
-   "css_class": "abi3-only",
-   "icon": "\u2717",
-   "has_abi3_wheel": true,
-   "has_abi3t_wheel": false,
-   "stable_free_threaded_wheel": false,
-   "title": "abi3 wheels, but no abi3t wheels"
-  },
-  {
-   "name": "pyside6-addons",
-   "downloads": 4425537,
-   "css_class": "abi3-only",
-   "icon": "\u2717",
-   "has_abi3_wheel": true,
-   "has_abi3t_wheel": false,
-   "stable_free_threaded_wheel": false,
-   "title": "abi3 wheels, but no abi3t wheels"
-  },
-  {
-   "name": "pylsqpack",
-   "downloads": 4358493,
-   "css_class": "abi3-only",
-   "icon": "\u2717",
-   "has_abi3_wheel": true,
-   "has_abi3t_wheel": false,
-   "stable_free_threaded_wheel": false,
-   "title": "abi3 wheels, but no abi3t wheels"
-  },
-  {
-   "name": "pinecone",
-   "downloads": 4345853,
-   "css_class": "abi3-only",
-   "icon": "\u2717",
-   "has_abi3_wheel": true,
-   "has_abi3t_wheel": false,
-   "stable_free_threaded_wheel": false,
-   "title": "abi3 wheels, but no abi3t wheels"
-  },
-  {
-   "name": "aioquic",
-   "downloads": 4312608,
-   "css_class": "abi3-only",
-   "icon": "\u2717",
-   "has_abi3_wheel": true,
-   "has_abi3t_wheel": false,
-   "stable_free_threaded_wheel": false,
-   "title": "abi3 wheels, but no abi3t wheels"
-  },
-  {
-   "name": "netcdf4",
-   "downloads": 4269963,
+   "downloads": 6775983,
    "css_class": "abi3-only",
    "icon": "\u2717",
    "has_abi3_wheel": true,
@@ -902,7 +692,7 @@
   },
   {
    "name": "zxing-cpp",
-   "downloads": 4151151,
+   "downloads": 6761771,
    "css_class": "abi3-only",
    "icon": "\u2717",
    "has_abi3_wheel": true,
@@ -911,8 +701,8 @@
    "title": "abi3 wheels, but no abi3t wheels"
   },
   {
-   "name": "ua-parser-rs",
-   "downloads": 4135643,
+   "name": "timezonefinder",
+   "downloads": 6660534,
    "css_class": "abi3t",
    "icon": "\ud83e\uddf5",
    "has_abi3_wheel": true,
@@ -921,8 +711,8 @@
    "title": "abi3 and abi3t wheels"
   },
   {
-   "name": "pyside6",
-   "downloads": 4111901,
+   "name": "tree-sitter-yaml",
+   "downloads": 6512009,
    "css_class": "abi3-only",
    "icon": "\u2717",
    "has_abi3_wheel": true,
@@ -931,8 +721,8 @@
    "title": "abi3 wheels, but no abi3t wheels"
   },
   {
-   "name": "fastexcel",
-   "downloads": 4001806,
+   "name": "tree-sitter-language-pack",
+   "downloads": 6197737,
    "css_class": "abi3-only",
    "icon": "\u2717",
    "has_abi3_wheel": true,
@@ -941,8 +731,8 @@
    "title": "abi3 wheels, but no abi3t wheels"
   },
   {
-   "name": "statsig-python-core",
-   "downloads": 3959161,
+   "name": "lancedb",
+   "downloads": 6075659,
    "css_class": "abi3-only",
    "icon": "\u2717",
    "has_abi3_wheel": true,
@@ -951,8 +741,8 @@
    "title": "abi3 wheels, but no abi3t wheels"
   },
   {
-   "name": "hf-transfer",
-   "downloads": 3934876,
+   "name": "tach",
+   "downloads": 5994853,
    "css_class": "abi3-only",
    "icon": "\u2717",
    "has_abi3_wheel": true,
@@ -961,8 +751,8 @@
    "title": "abi3 wheels, but no abi3t wheels"
   },
   {
-   "name": "igraph",
-   "downloads": 3843803,
+   "name": "pyside6-essentials",
+   "downloads": 5864746,
    "css_class": "abi3-only",
    "icon": "\u2717",
    "has_abi3_wheel": true,
@@ -971,8 +761,88 @@
    "title": "abi3 wheels, but no abi3t wheels"
   },
   {
-   "name": "pycocotools",
-   "downloads": 3655901,
+   "name": "pylsqpack",
+   "downloads": 5671905,
+   "css_class": "abi3-only",
+   "icon": "\u2717",
+   "has_abi3_wheel": true,
+   "has_abi3t_wheel": false,
+   "stable_free_threaded_wheel": false,
+   "title": "abi3 wheels, but no abi3t wheels"
+  },
+  {
+   "name": "aioquic",
+   "downloads": 5648424,
+   "css_class": "abi3-only",
+   "icon": "\u2717",
+   "has_abi3_wheel": true,
+   "has_abi3t_wheel": false,
+   "stable_free_threaded_wheel": false,
+   "title": "abi3 wheels, but no abi3t wheels"
+  },
+  {
+   "name": "shiboken6",
+   "downloads": 5436752,
+   "css_class": "abi3-only",
+   "icon": "\u2717",
+   "has_abi3_wheel": true,
+   "has_abi3t_wheel": false,
+   "stable_free_threaded_wheel": false,
+   "title": "abi3 wheels, but no abi3t wheels"
+  },
+  {
+   "name": "pyiceberg-core",
+   "downloads": 5390660,
+   "css_class": "abi3-only",
+   "icon": "\u2717",
+   "has_abi3_wheel": true,
+   "has_abi3t_wheel": false,
+   "stable_free_threaded_wheel": false,
+   "title": "abi3 wheels, but no abi3t wheels"
+  },
+  {
+   "name": "clarabel",
+   "downloads": 5380915,
+   "css_class": "abi3-only",
+   "icon": "\u2717",
+   "has_abi3_wheel": true,
+   "has_abi3t_wheel": false,
+   "stable_free_threaded_wheel": false,
+   "title": "abi3 wheels, but no abi3t wheels"
+  },
+  {
+   "name": "cftime",
+   "downloads": 5346141,
+   "css_class": "abi3-only",
+   "icon": "\u2717",
+   "has_abi3_wheel": true,
+   "has_abi3t_wheel": false,
+   "stable_free_threaded_wheel": false,
+   "title": "abi3 wheels, but no abi3t wheels"
+  },
+  {
+   "name": "netcdf4",
+   "downloads": 5120046,
+   "css_class": "abi3-only",
+   "icon": "\u2717",
+   "has_abi3_wheel": true,
+   "has_abi3t_wheel": false,
+   "stable_free_threaded_wheel": false,
+   "title": "abi3 wheels, but no abi3t wheels"
+  },
+  {
+   "name": "pipdeptree",
+   "downloads": 5033981,
+   "css_class": "abi3-only",
+   "icon": "\u2717",
+   "has_abi3_wheel": true,
+   "has_abi3t_wheel": false,
+   "stable_free_threaded_wheel": false,
+   "title": "abi3 wheels, but no abi3t wheels"
+  },
+  {
+   "name": "llguidance",
+   "downloads": 4822979,
    "css_class": "abi3-only",
    "icon": "\u2717",
    "has_abi3_wheel": true,
@@ -982,7 +852,7 @@
   },
   {
    "name": "astropy",
-   "downloads": 3557550,
+   "downloads": 4705387,
    "css_class": "abi3-only",
    "icon": "\u2717",
    "has_abi3_wheel": true,
@@ -991,15 +861,145 @@
    "title": "abi3 wheels, but no abi3t wheels"
   },
   {
-   "name": "tree-sitter-json",
-   "downloads": 3463040,
+   "name": "pycocotools",
+   "downloads": 4616202,
    "css_class": "abi3-only",
    "icon": "\u2717",
    "has_abi3_wheel": true,
    "has_abi3t_wheel": false,
    "stable_free_threaded_wheel": false,
    "title": "abi3 wheels, but no abi3t wheels"
+  },
+  {
+   "name": "pinecone",
+   "downloads": 4553136,
+   "css_class": "abi3-only",
+   "icon": "\u2717",
+   "has_abi3_wheel": true,
+   "has_abi3t_wheel": false,
+   "stable_free_threaded_wheel": false,
+   "title": "abi3 wheels, but no abi3t wheels"
+  },
+  {
+   "name": "pyside6-addons",
+   "downloads": 4482452,
+   "css_class": "abi3-only",
+   "icon": "\u2717",
+   "has_abi3_wheel": true,
+   "has_abi3t_wheel": false,
+   "stable_free_threaded_wheel": false,
+   "title": "abi3 wheels, but no abi3t wheels"
+  },
+  {
+   "name": "casadi",
+   "downloads": 4426238,
+   "css_class": "abi3-only",
+   "icon": "\u2717",
+   "has_abi3_wheel": true,
+   "has_abi3t_wheel": false,
+   "stable_free_threaded_wheel": false,
+   "title": "abi3 wheels, but no abi3t wheels"
+  },
+  {
+   "name": "fastexcel",
+   "downloads": 4377423,
+   "css_class": "abi3-only",
+   "icon": "\u2717",
+   "has_abi3_wheel": true,
+   "has_abi3t_wheel": false,
+   "stable_free_threaded_wheel": false,
+   "title": "abi3 wheels, but no abi3t wheels"
+  },
+  {
+   "name": "igraph",
+   "downloads": 4306226,
+   "css_class": "abi3-only",
+   "icon": "\u2717",
+   "has_abi3_wheel": true,
+   "has_abi3t_wheel": false,
+   "stable_free_threaded_wheel": false,
+   "title": "abi3 wheels, but no abi3t wheels"
+  },
+  {
+   "name": "pyside6",
+   "downloads": 4198944,
+   "css_class": "abi3-only",
+   "icon": "\u2717",
+   "has_abi3_wheel": true,
+   "has_abi3t_wheel": false,
+   "stable_free_threaded_wheel": false,
+   "title": "abi3 wheels, but no abi3t wheels"
+  },
+  {
+   "name": "statsig-python-core",
+   "downloads": 4182705,
+   "css_class": "abi3-only",
+   "icon": "\u2717",
+   "has_abi3_wheel": true,
+   "has_abi3t_wheel": false,
+   "stable_free_threaded_wheel": false,
+   "title": "abi3 wheels, but no abi3t wheels"
+  },
+  {
+   "name": "tree-sitter-ruby",
+   "downloads": 4178115,
+   "css_class": "abi3-only",
+   "icon": "\u2717",
+   "has_abi3_wheel": true,
+   "has_abi3t_wheel": false,
+   "stable_free_threaded_wheel": false,
+   "title": "abi3 wheels, but no abi3t wheels"
+  },
+  {
+   "name": "pyerfa",
+   "downloads": 4139805,
+   "css_class": "abi3-only",
+   "icon": "\u2717",
+   "has_abi3_wheel": true,
+   "has_abi3t_wheel": false,
+   "stable_free_threaded_wheel": false,
+   "title": "abi3 wheels, but no abi3t wheels"
+  },
+  {
+   "name": "rfc3161-client",
+   "downloads": 4071993,
+   "css_class": "abi3-only",
+   "icon": "\u2717",
+   "has_abi3_wheel": true,
+   "has_abi3t_wheel": false,
+   "stable_free_threaded_wheel": false,
+   "title": "abi3 wheels, but no abi3t wheels"
+  },
+  {
+   "name": "chdb-core",
+   "downloads": 3982183,
+   "css_class": "abi3-only",
+   "icon": "\u2717",
+   "has_abi3_wheel": true,
+   "has_abi3t_wheel": false,
+   "stable_free_threaded_wheel": false,
+   "title": "abi3 wheels, but no abi3t wheels"
+  },
+  {
+   "name": "tree-sitter-php",
+   "downloads": 3932555,
+   "css_class": "abi3-only",
+   "icon": "\u2717",
+   "has_abi3_wheel": true,
+   "has_abi3t_wheel": false,
+   "stable_free_threaded_wheel": false,
+   "title": "abi3 wheels, but no abi3t wheels"
+  },
+  {
+   "name": "ua-parser-rs",
+   "downloads": 3927290,
+   "css_class": "abi3t",
+   "icon": "\ud83e\uddf5",
+   "has_abi3_wheel": true,
+   "has_abi3t_wheel": true,
+   "stable_free_threaded_wheel": true,
+   "title": "abi3 and abi3t wheels"
   }
  ],
- "last_update": "Monday, 30 November 2026, 23:09:38 UTC"
+ "last_update": "Thursday, 03 December 2026, 12:19:22 UTC"
 }
