@@ -473,12 +473,12 @@
   {
    "name": "audioop-lts",
    "downloads": 12448248,
-   "css_class": "abi3-only",
-   "icon": "\u2717",
+   "css_class": "abi3t",
+   "icon": "\ud83e\uddf5",
    "has_abi3_wheel": true,
-   "has_abi3t_wheel": false,
-   "stable_free_threaded_wheel": false,
-   "title": "abi3 wheels, but no abi3t wheels"
+   "has_abi3t_wheel": true,
+   "stable_free_threaded_wheel": true,
+   "title": "abi3 and abi3t wheels"
   },
   {
    "name": "tree-sitter-bash",
@@ -843,12 +843,12 @@
   {
    "name": "llguidance",
    "downloads": 4822979,
-   "css_class": "abi3-only",
-   "icon": "\u2717",
+   "css_class": "abi3t",
+   "icon": "\ud83e\uddf5",
    "has_abi3_wheel": true,
-   "has_abi3t_wheel": false,
-   "stable_free_threaded_wheel": false,
-   "title": "abi3 wheels, but no abi3t wheels"
+   "has_abi3t_wheel": true,
+   "stable_free_threaded_wheel": true,
+   "title": "abi3 and abi3t wheels"
   },
   {
    "name": "astropy",
@@ -1001,5 +1001,5 @@
    "title": "abi3 and abi3t wheels"
   }
  ],
- "last_update": "Tuesday, 15 December 2026, 07:24:01 UTC"
+ "last_update": "Wednesday, 16 December 2026, 04:40:11 UTC"
 }
