@@ -771,16 +771,6 @@
    "title": "abi3 wheels, but no abi3t wheels"
   },
   {
-   "name": "aioquic",
-   "downloads": 5648424,
-   "css_class": "abi3-only",
-   "icon": "\u2717",
-   "has_abi3_wheel": true,
-   "has_abi3t_wheel": false,
-   "stable_free_threaded_wheel": false,
-   "title": "abi3 wheels, but no abi3t wheels"
-  },
-  {
    "name": "shiboken6",
    "downloads": 5436752,
    "css_class": "abi3-only",
@@ -999,7 +989,17 @@
    "has_abi3t_wheel": true,
    "stable_free_threaded_wheel": true,
    "title": "abi3 and abi3t wheels"
+  },
+  {
+   "name": "uharfbuzz",
+   "downloads": 3915352,
+   "css_class": "abi3-only",
+   "icon": "\u2717",
+   "has_abi3_wheel": true,
+   "has_abi3t_wheel": false,
+   "stable_free_threaded_wheel": false,
+   "title": "abi3 wheels, but no abi3t wheels"
   }
  ],
- "last_update": "Friday, 18 December 2026, 16:04:46 UTC"
+ "last_update": "Saturday, 19 December 2026, 15:23:22 UTC"
 }
