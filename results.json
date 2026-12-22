@@ -761,6 +761,16 @@
    "title": "abi3 wheels, but no abi3t wheels"
   },
   {
+   "name": "harfile",
+   "downloads": 5861144,
+   "css_class": "abi3t",
+   "icon": "\ud83e\uddf5",
+   "has_abi3_wheel": true,
+   "has_abi3t_wheel": true,
+   "stable_free_threaded_wheel": true,
+   "title": "abi3 and abi3t wheels"
+  },
+  {
    "name": "pylsqpack",
    "downloads": 5671905,
    "css_class": "abi3-only",
@@ -989,17 +999,7 @@
    "has_abi3t_wheel": true,
    "stable_free_threaded_wheel": true,
    "title": "abi3 and abi3t wheels"
-  },
-  {
-   "name": "uharfbuzz",
-   "downloads": 3915352,
-   "css_class": "abi3-only",
-   "icon": "\u2717",
-   "has_abi3_wheel": true,
-   "has_abi3t_wheel": false,
-   "stable_free_threaded_wheel": false,
-   "title": "abi3 wheels, but no abi3t wheels"
   }
  ],
- "last_update": "Monday, 21 December 2026, 19:41:36 UTC"
+ "last_update": "Tuesday, 22 December 2026, 17:25:43 UTC"
 }
